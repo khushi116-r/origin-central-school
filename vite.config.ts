@@ -8,6 +8,10 @@ const STATIC_DIRS = ['pages', 'parent', 'admin', 'css', 'js', 'data', 'assets'];
 
 export default defineConfig(() => {
   return {
+    base: '/origin-central-school/',
+    build: {
+      outDir: 'dist',
+    },
     plugins: [
       react(),
       tailwindcss(),
