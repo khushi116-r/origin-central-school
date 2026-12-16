@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sports &amp; Games | Origin Central School</title>
+    <meta name="description" content="Explore athletics, outdoor courts, indoor games, and physical education at Origin Central School." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+    <div id="page-banner-mount"></div>
+
+    <main>
+      <section class="section">
+        <div class="container split-stretch">
+          <div class="split-media">
+            <img src="/src/assets/images/sports_playground_1797434927837.jpg" alt="Origin Central School Sports Complex" />
+          </div>
+          <div>
+            <span class="section-kicker">Athletics &amp; Fitness</span>
+            <h2>Sports Complex &amp; Physical Education</h2>
+            <p>
+              Physical vitality, teamwork, and sportsmanship are integral to life at Origin Central School. Under the guidance of qualified physical education instructors, students participate in structured daily fitness routines alongside specialized coaching.
+            </p>
+            <ul>
+              <li>Multi-lane athletic running track and landscaped football turf</li>
+              <li>Outdoor basketball and volleyball courts</li>
+              <li>Indoor table tennis, chess, badminton, and yoga hall</li>
+              <li>Annual Inter-House Sports Meet and zonal tournament participation</li>
+            </ul>
+            <a href="facilities.html" class="btn btn-outline btn-sm" style="margin-top:0.75rem;">Back to Facilities</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        OCS.Components.renderPageBanner(
+          'Sports & Games',
+          'Building teamwork, resilience, and physical well-being through structured athletics.',
+          [{ label: 'Home', href: 'index.html' }, { label: 'Facilities', href: 'pages/facilities.html' }, { label: 'Sports & Games' }]
+        );
+      });
+    </script>
+  </body>
+</html>

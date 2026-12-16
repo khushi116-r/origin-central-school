@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notice Board | Origin Central School</title>
+    <meta name="description" content="Official notices, circulars, examination schedules, and parent announcements from Origin Central School." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/forms.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+    <div id="page-banner-mount"></div>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="demo-notice">
+            <strong>Sample Notice Board:</strong> Announcements below are sample placeholders and can be created, edited, or published via the Admin Dashboard.
+          </div>
+
+          <div class="filter-bar">
+            <div class="filter-tabs" id="notice-category-tabs">
+              <button type="button" class="filter-tab active" data-category="All">All</button>
+              <button type="button" class="filter-tab" data-category="General Notices">General</button>
+              <button type="button" class="filter-tab" data-category="Examination Notices">Examinations</button>
+              <button type="button" class="filter-tab" data-category="Holiday Notices">Holidays</button>
+              <button type="button" class="filter-tab" data-category="Admission Notices">Admissions</button>
+              <button type="button" class="filter-tab" data-category="Events">Events</button>
+              <button type="button" class="filter-tab" data-category="Parent Announcements">Parent Announcements</button>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:2rem;">
+            <input type="search" id="notice-search" class="form-control" style="max-width:340px;" placeholder="Search notices by keyword..." aria-label="Search notices" />
+            <input type="date" id="notice-date" class="form-control" style="max-width:200px;" aria-label="Filter notices from date" />
+          </div>
+
+          <div class="grid-3" id="notices-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/notices.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        OCS.Components.renderPageBanner(
+          'School Notice Board',
+          'Search, filter, and download circulars and academic announcements.',
+          [{ label: 'Home', href: 'index.html' }, { label: 'Notice Board' }]
+        );
+      });
+    </script>
+  </body>
+</html>

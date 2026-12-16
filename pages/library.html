@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>School Library | Origin Central School</title>
+    <meta name="description" content="Explore the central academic library and reading hall at Origin Central School." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+    <div id="page-banner-mount"></div>
+
+    <main>
+      <section class="section">
+        <div class="container split-stretch">
+          <div>
+            <span class="section-kicker">Knowledge Hub</span>
+            <h2>Central Library &amp; Reading Hall</h2>
+            <p>
+              Our sunlit central library nurtures independent reading habits, research discipline, and quiet reflection. Stocked across subject encyclopedias, CBSE reference texts, multilingual literature, and academic periodicals, the library welcomes scheduled class reading hours as well as individual study.
+            </p>
+            <ul>
+              <li>Organized reference, fiction, biography, and competitive exam sections</li>
+              <li>Dedicated quiet reading tables and junior storytelling corner</li>
+              <li>Guided citation and research skills workshops for middle and senior wings</li>
+            </ul>
+            <a href="facilities.html" class="btn btn-outline btn-sm" style="margin-top:0.75rem;">Back to Facilities</a>
+          </div>
+          <div class="split-media">
+            <img src="/src/assets/images/school_library_1797434928802.jpg" alt="Origin Central School Library" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        OCS.Components.renderPageBanner(
+          'School Library',
+          'A quiet, sunlit academic space built to cultivate lifelong reading and research habits.',
+          [{ label: 'Home', href: 'index.html' }, { label: 'Facilities', href: 'pages/facilities.html' }, { label: 'Library' }]
+        );
+      });
+    </script>
+  </body>
+</html>

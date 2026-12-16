@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Transportation | Origin Central School</title>
+    <meta name="description" content="Explore safe school bus routes, student transport policies, and safety protocols at Origin Central School." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+    <div id="page-banner-mount"></div>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="grid-2" style="margin-bottom:2.5rem;">
+            <article class="card">
+              <span class="section-kicker">Safe Commute</span>
+              <h2>School Transport Service</h2>
+              <p>
+                Origin Central School coordinates dedicated bus routes across major residential sectors to provide punctual, supervised daily commutes for students. Every vehicle undergoes routine mechanical inspection and adheres to CBSE and transport authority safety norms.
+              </p>
+              <ul>
+                <li>Trained drivers and female bus attendants on every route</li>
+                <li>First-aid kit, fire extinguisher, and speed governors installed</li>
+                <li>Authorized guardian escort verification during afternoon drop-off</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Sample Route Coverage Overview</h3>
+              <p style="font-size:0.875rem;color:var(--color-text-muted);margin-bottom:1rem;">
+                Exact pickup points and timings are confirmed by the Transport Office upon admission enrollment.
+              </p>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead><tr><th>Route (Sample)</th><th>Coverage Zones</th><th>Morning Arrival</th></tr></thead>
+                  <tbody>
+                    <tr><td><strong>Route 01</strong></td><td>North Sector &amp; Civil Lines</td><td class="tabular-nums">7:45 AM</td></tr>
+                    <tr><td><strong>Route 02</strong></td><td>Green Park &amp; Central Market</td><td class="tabular-nums">7:50 AM</td></tr>
+                    <tr><td><strong>Route 03</strong></td><td>Lakeview Colony &amp; Model Town</td><td class="tabular-nums">7:45 AM</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+          <a href="contact.html" class="btn btn-primary btn-sm">Enquire About Bus Routes</a>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        OCS.Components.renderPageBanner(
+          'School Transportation',
+          'Safe, supervised, and punctual bus routes across the city.',
+          [{ label: 'Home', href: 'index.html' }, { label: 'Facilities', href: 'pages/facilities.html' }, { label: 'Transportation' }]
+        );
+      });
+    </script>
+  </body>
+</html>

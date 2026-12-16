@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us | Origin Central School</title>
+    <meta name="description" content="Learn about Origin Central School's background, educational philosophy, CBSE academic approach, and institutional milestones." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+    <div id="page-banner-mount"></div>
+
+    <main>
+      <section class="section">
+        <div class="container split-stretch">
+          <div>
+            <span class="section-kicker">Our Heritage</span>
+            <h2>Introduction &amp; Background</h2>
+            <p>
+              Origin Central School is a CBSE-affiliated co-educational institution dedicated to providing structured, forward-looking schooling from Pre-Primary through Senior Secondary levels. Established with a commitment to accessible academic quality, the school blends strong foundational literacy and numeracy with scientific curiosity and civic responsibility.
+            </p>
+            <p>
+              Our campus brings together sunlit classrooms, practical science and computer laboratories, a curated central library, and expansive outdoor athletics facilities so students develop intellectually, physically, and ethically.
+            </p>
+            <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1.25rem;">
+              <a href="vision-mission.html" class="btn btn-primary btn-sm">Vision &amp; Mission</a>
+              <a href="principal.html" class="btn btn-outline btn-sm">Principal's Desk</a>
+              <a href="infrastructure.html" class="btn btn-outline btn-sm">Campus Infrastructure</a>
+            </div>
+          </div>
+          <div class="split-media">
+            <img src="/src/assets/images/hero_school_campus_1797434927298.jpg" alt="Origin Central School main campus building" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-light">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">How We Teach</span>
+            <h2>Educational Philosophy &amp; Approach</h2>
+            <p class="section-lead">Our pedagogy prioritizes conceptual understanding, ethical grounding, and joyful participation over rote memorization.</p>
+          </div>
+          <div class="grid-3">
+            <article class="card">
+              <div class="editorial-index">01. Clarity</div>
+              <h3>Concept-First Learning</h3>
+              <p class="card-desc">Every subject begins with real-world inquiry and visual explanation before progressing to analytical practice.</p>
+            </article>
+            <article class="card">
+              <div class="editorial-index">02. Character</div>
+              <h3>Values &amp; Discipline</h3>
+              <p class="card-desc">Daily assemblies, house mentorship, and community service encourage empathy, honesty, and respect.</p>
+            </article>
+            <article class="card">
+              <div class="editorial-index">03. Readiness</div>
+              <h3>Holistic Milestones</h3>
+              <p class="card-desc">Balanced emphasis on CBSE board readiness, communication fluency, and creative/athletic expression.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Institutional Highlights</span>
+            <h2>Key Academic &amp; Co-Curricular Pillars</h2>
+          </div>
+          <div class="grid-2">
+            <div class="card">
+              <h3>Academic Standards</h3>
+              <p class="card-desc">Structured continuous assessments, remedial mentorship clinics, and regular parent-teacher interactions ensure every learner receives timely guidance.</p>
+            </div>
+            <div class="card">
+              <h3>Co-Curricular Enrichment</h3>
+              <p class="card-desc">Students participate in Science Expos, Model Assemblies, inter-house sports championships, music, and visual arts clubs throughout the year.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        OCS.Components.renderPageBanner(
+          'About Origin Central School',
+          'Building strong academic foundations, ethical character, and confident lifelong learners.',
+          [{ label: 'Home', href: 'index.html' }, { label: 'About Us' }]
+        );
+      });
+    </script>
+  </body>
+</html>

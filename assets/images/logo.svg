@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Origin Central School Crest Logo">
+  <defs>
+    <linearGradient id="shieldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#102A43"/>
+      <stop offset="100%" stop-color="#1B3B5A"/>
+    </linearGradient>
+  </defs>
+  <path d="M60 8 L106 24 V60 C106 86 85 104 60 112 C35 104 14 86 14 60 V24 Z" fill="url(#shieldGrad)" stroke="#F4B942" stroke-width="4"/>
+  <path d="M60 16 L98 29 V59 C98 81 80 96 60 103 C40 96 22 81 22 59 V29 Z" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+  <!-- Open Book Motif -->
+  <path d="M36 52 C44 47 54 48 60 54 C66 48 76 47 84 52 V76 C76 72 66 73 60 79 C54 73 44 72 36 76 Z" fill="#FFFFFF"/>
+  <line x1="60" y1="54" x2="60" y2="79" stroke="#102A43" stroke-width="2.5"/>
+  <!-- Rising Sun / Torch -->
+  <circle cx="60" cy="37" r="7.5" fill="#F4B942"/>
+  <path d="M46 41 H74" stroke="#F4B942" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Motto Ribbon -->
+  <path d="M38 87 H82" stroke="#F4B942" stroke-width="2" stroke-linecap="round"/>
+  <text x="60" y="96" text-anchor="middle" fill="#F4B942" font-family="Poppins, sans-serif" font-size="7.5" font-weight="700" letter-spacing="1.4">OCS</text>
+</svg>

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "FAC-001",
+    "name": "Dr. Sarita Sharma (Sample)",
+    "designation": "Principal",
+    "department": "Administration",
+    "subject": "Educational Leadership & English",
+    "qualification": "Ph.D. Education, M.A. English, B.Ed.",
+    "experience": "22 Years",
+    "email": "principal@origincentralschool.edu",
+    "photo": "/src/assets/images/principal_portrait_1797434928828.jpg",
+    "bio": "Leads academic planning, faculty mentorship, and student welfare across all CBSE wings."
+  },
+  {
+    "id": "FAC-002",
+    "name": "Mr. Arvind Deshmukh (Sample)",
+    "designation": "PGT Physics",
+    "department": "Science",
+    "subject": "Physics (Classes XI–XII)",
+    "qualification": "M.Sc. Physics, B.Ed.",
+    "experience": "14 Years",
+    "email": "arvind.sample@origincentralschool.edu",
+    "photo": "",
+    "bio": "Focuses on experimental inquiry, Olympiad preparation, and conceptual clarity in mechanics and electromagnetism."
+  },
+  {
+    "id": "FAC-003",
+    "name": "Ms. Nandini Rao (Sample)",
+    "designation": "PGT Mathematics",
+    "department": "Mathematics",
+    "subject": "Mathematics (Classes IX–XII)",
+    "qualification": "M.Sc. Mathematics, B.Ed.",
+    "experience": "12 Years",
+    "email": "nandini.sample@origincentralschool.edu",
+    "photo": "",
+    "bio": "Coordinates the mathematics laboratory and fosters analytical problem-solving across secondary classes."
+  },
+  {
+    "id": "FAC-004",
+    "name": "Mrs. Kavita Joshi (Sample)",
+    "designation": "TGT English",
+    "department": "Languages",
+    "subject": "English Literature & Communication",
+    "qualification": "M.A. English, B.Ed.",
+    "experience": "10 Years",
+    "email": "kavita.sample@origincentralschool.edu",
+    "photo": "",
+    "bio": "Mentors debate societies, reading circles, and editorial publications for middle and secondary students."
+  },
+  {
+    "id": "FAC-005",
+    "name": "Mr. Siddharth Menon (Sample)",
+    "designation": "PGT Computer Science",
+    "department": "Computer Science",
+    "subject": "Computer Science & AI",
+    "qualification": "M.Tech. Computer Science, B.Ed.",
+    "experience": "9 Years",
+    "email": "siddharth.sample@origincentralschool.edu",
+    "photo": "",
+    "bio": "Oversees coding labs, Python programming, and responsible digital literacy initiatives."
+  },
+  {
+    "id": "FAC-006",
+    "name": "Ms. Priya Chawla (Sample)",
+    "designation": "PRT Coordinator",
+    "department": "Primary Wing",
+    "subject": "Foundational Literacy & EVS",
+    "qualification": "M.A., D.El.Ed., B.Ed.",
+    "experience": "11 Years",
+    "email": "priya.sample@origincentralschool.edu",
+    "photo": "",
+    "bio": "Leads activity-based foundational learning for Classes I to V in alignment with NEP 2020."
+  }
+]

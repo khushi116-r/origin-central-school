@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Terms &amp; Conditions | Origin Central School</title>
+    <meta name="description" content="Terms and conditions governing use of the Origin Central School website and portals." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+    <div id="page-banner-mount"></div>
+
+    <main>
+      <section class="section">
+        <div class="container" style="max-width:860px;">
+          <div class="card" style="padding:2rem;">
+            <h2>Terms &amp; Conditions</h2>
+            <p>By accessing the Origin Central School website, Parent Portal, or Admissions application system, users agree to the following guidelines:</p>
+            <h3>1. Accuracy of Information</h3>
+            <p>Parents and applicants are responsible for providing accurate personal and academic details during admission registration. Admission confirmation remains subject to verification of original documents by the school office.</p>
+            <h3>2. Demonstration Environment</h3>
+            <p>Sample notices, examination results, fee receipts, and login accounts marked as demonstration data are provided to showcase portal workflows and do not represent live financial or statutory CBSE records until connected to the school's production database.</p>
+            <h3>3. Acceptable Portal Use</h3>
+            <p>Unauthorized attempts to access administrative portals, tamper with published circulars, or misrepresent applicant credentials are strictly prohibited.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        OCS.Components.renderPageBanner(
+          'Terms & Conditions',
+          'Website, Admissions Portal, and Parent Portal usage guidelines.',
+          [{ label: 'Home', href: 'index.html' }, { label: 'Terms & Conditions' }]
+        );
+      });
+    </script>
+  </body>
+</html>

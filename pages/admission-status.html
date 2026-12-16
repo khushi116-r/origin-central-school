@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Check Admission Status | Origin Central School</title>
+    <meta name="description" content="Check your Origin Central School online admission application status using your reference number and registered mobile number." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/forms.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+    <div id="page-banner-mount"></div>
+
+    <main>
+      <section class="section">
+        <div class="container" style="max-width:740px;">
+          <div class="demo-notice">
+            <strong>Sample Test Applications:</strong> Try <code>OCS-ADM-2026-1042</code> (Mobile: <code>9822001122</code>) or <code>OCS-ADM-2026-1089</code> (Mobile: <code>9833004455</code>), or submit your own application first.
+          </div>
+
+          <div class="card" style="margin-bottom:2rem;">
+            <h3 style="margin-bottom:1rem;">Track Application Status</h3>
+            <form id="status-check-form" class="form-grid" novalidate>
+              <div class="form-group">
+                <label class="form-label" for="status-app-id">Application Number <span class="form-required">*</span></label>
+                <input id="status-app-id" class="form-control" placeholder="e.g. OCS-ADM-2026-1042" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="status-phone">Registered Mobile Number <span class="form-required">*</span></label>
+                <input id="status-phone" class="form-control" data-validate="phone" placeholder="10-digit mobile" required />
+              </div>
+              <div class="form-group full-width">
+                <button type="submit" class="btn btn-primary">Check Application Status</button>
+              </div>
+            </form>
+          </div>
+
+          <div id="status-result-box"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/validation.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/admission.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        OCS.Components.renderPageBanner(
+          'Admission Status Tracker',
+          'Check whether your application is Pending, Under Review, Approved, or Rejected.',
+          [{ label: 'Home', href: 'index.html' }, { label: 'Admissions', href: 'pages/admissions.html' }, { label: 'Application Status' }]
+        );
+      });
+    </script>
+  </body>
+</html>

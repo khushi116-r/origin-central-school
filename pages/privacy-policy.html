@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy | Origin Central School</title>
+    <meta name="description" content="Privacy Policy and student data protection principles for Origin Central School." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+    <div id="page-banner-mount"></div>
+
+    <main>
+      <section class="section">
+        <div class="container" style="max-width:860px;">
+          <div class="card" style="padding:2rem;">
+            <h2>Privacy Policy</h2>
+            <p>Origin Central School respects the privacy of students, parents, educators, and website visitors. This policy outlines how information submitted through admission forms, enquiries, and portals is handled.</p>
+            <h3>1. Information Collected</h3>
+            <p>Information provided via admission applications, enquiry forms, or career applications (such as student name, parent contact details, academic history, and uploaded document metadata) is collected solely for educational administration and admissions processing.</p>
+            <h3>2. Demonstration Mode Notice</h3>
+            <p>In this frontend demonstration build, form entries are stored locally in your browser's <code>localStorage</code> for testing purposes. No payment card numbers or sensitive banking credentials are collected or stored.</p>
+            <h3>3. Production Security &amp; Access Control</h3>
+            <p>In production deployment with a secured backend (Flask &amp; MySQL), student and parent records are protected behind encrypted HTTPS connections, server-side session authentication, and role-based access controls.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        OCS.Components.renderPageBanner(
+          'Privacy Policy',
+          'How Origin Central School handles student, parent, and applicant information.',
+          [{ label: 'Home', href: 'index.html' }, { label: 'Privacy Policy' }]
+        );
+      });
+    </script>
+  </body>
+</html>

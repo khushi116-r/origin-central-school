@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Classrooms | Origin Central School</title>
+    <meta name="description" content="Explore interactive digital smart classrooms at Origin Central School." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+    <div id="page-banner-mount"></div>
+
+    <main>
+      <section class="section">
+        <div class="container split-stretch">
+          <div>
+            <span class="section-kicker">Interactive Learning</span>
+            <h2>Technology-Enabled Smart Classrooms</h2>
+            <p>
+              Our classrooms are designed around clarity, comfort, and active student participation. Each room integrates high-definition interactive flat-panel displays with NCERT and CBSE multimedia modules so abstract concepts in science, geography, and mathematics become visual and memorable.
+            </p>
+            <ul>
+              <li>Interactive digital touchboards and audio-visual teaching aids</li>
+              <li>Ergonomic furniture arranged for unobstructed sightlines</li>
+              <li>Abundant natural daylight and cross-ventilation</li>
+              <li>Balanced teacher-to-student ratio for personal attention</li>
+            </ul>
+            <a href="facilities.html" class="btn btn-outline btn-sm" style="margin-top:0.75rem;">Back to All Facilities</a>
+          </div>
+          <div class="split-media">
+            <img src="/src/assets/images/smart_classroom_1797434927048.jpg" alt="Smart Classroom at Origin Central School" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        OCS.Components.renderPageBanner(
+          'Smart Classrooms',
+          'Bright, ergonomically designed rooms integrated with interactive digital boards.',
+          [{ label: 'Home', href: 'index.html' }, { label: 'Facilities', href: 'pages/facilities.html' }, { label: 'Smart Classrooms' }]
+        );
+      });
+    </script>
+  </body>
+</html>

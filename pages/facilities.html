@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Facilities | Origin Central School</title>
+    <meta name="description" content="Explore smart classrooms, science & computer labs, library, sports complex, transport, activity rooms, and campus safety at Origin Central School." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+    <div id="page-banner-mount"></div>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="grid-3">
+            <article class="card card-media card-hover">
+              <div class="card-media-img"><img src="/src/assets/images/smart_classroom_1797434927048.jpg" alt="Smart Classrooms" loading="lazy" /></div>
+              <div class="card-media-body">
+                <h3>Smart Classrooms</h3>
+                <p class="card-desc">Digital interactive panels, high-visibility ergonomics, and well-lit collaborative learning spaces.</p>
+                <a href="smart-classrooms.html" class="card-link">Explore Smart Classrooms &rarr;</a>
+              </div>
+            </article>
+            <article class="card card-media card-hover">
+              <div class="card-media-img"><img src="/src/assets/images/science_laboratory_1797434927774.jpg" alt="Science and Computer Laboratories" loading="lazy" /></div>
+              <div class="card-media-body">
+                <h3>Science &amp; Computer Labs</h3>
+                <p class="card-desc">Fully equipped Physics, Chemistry, Biology, and Computer Science laboratories for practical inquiry.</p>
+                <a href="laboratories.html" class="card-link">Explore Laboratories &rarr;</a>
+              </div>
+            </article>
+            <article class="card card-media card-hover">
+              <div class="card-media-img"><img src="/src/assets/images/school_library_1797434928802.jpg" alt="School Library" loading="lazy" /></div>
+              <div class="card-media-body">
+                <h3>Central Library</h3>
+                <p class="card-desc">Curated academic references, fiction collections, periodicals, and quiet individual study tables.</p>
+                <a href="library.html" class="card-link">Explore Library &rarr;</a>
+              </div>
+            </article>
+            <article class="card card-media card-hover">
+              <div class="card-media-img"><img src="/src/assets/images/sports_playground_1797434927837.jpg" alt="Sports and Games Complex" loading="lazy" /></div>
+              <div class="card-media-body">
+                <h3>Sports &amp; Games</h3>
+                <p class="card-desc">400m athletics track, football pitch, basketball courts, and structured physical education coaching.</p>
+                <a href="sports.html" class="card-link">Explore Sports &rarr;</a>
+              </div>
+            </article>
+            <article class="card card-hover">
+              <h3>Transportation Fleet</h3>
+              <p class="card-desc">Safe, supervised school bus routes covering major residential sectors with trained attendants and route tracking.</p>
+              <a href="transport.html" class="card-link">Explore Transport &rarr;</a>
+            </article>
+            <article class="card card-hover" id="activity-rooms">
+              <h3>Co-Curricular &amp; Activity Rooms</h3>
+              <p class="card-desc">Dedicated studios for fine arts, vocal &amp; instrumental music, classical &amp; contemporary dance, and theatre.</p>
+              <a href="gallery.html" class="card-link">See Student Activities &rarr;</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-light" id="safety-security">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Campus Care</span>
+            <h2>Safety, Security &amp; Wellness Standards</h2>
+            <p class="section-lead">Student safety is supported by clear campus protocols and trained personnel.</p>
+          </div>
+          <div class="grid-3">
+            <div class="card">
+              <h4>24/7 Campus Supervision</h4>
+              <p class="card-desc" style="margin:0;">Controlled entry gates, visitor verification passes, and CCTV monitoring across corridors and grounds.</p>
+            </div>
+            <div class="card">
+              <h4>Medical Infirmary</h4>
+              <p class="card-desc" style="margin:0;">Dedicated health bay with first-aid supplies and prompt parent notification protocols.</p>
+            </div>
+            <div class="card">
+              <h4>Fire &amp; Emergency Readiness</h4>
+              <p class="card-desc" style="margin:0;">Certified fire safety equipment, clear evacuation signage, and periodic campus safety drills.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        OCS.Components.renderPageBanner(
+          'Campus Facilities',
+          'Modern spaces built to support academic excellence, athletics, creativity, and student safety.',
+          [{ label: 'Home', href: 'index.html' }, { label: 'Facilities' }]
+        );
+      });
+    </script>
+  </body>
+</html>

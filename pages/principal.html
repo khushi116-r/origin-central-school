@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Principal's Message | Origin Central School</title>
+    <meta name="description" content="Read the Principal's welcome message, professional biography, and educational philosophy at Origin Central School." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+    <div id="page-banner-mount"></div>
+
+    <main>
+      <section class="section">
+        <div class="container principal-split">
+          <div class="principal-photo-frame">
+            <img id="principal-portrait-img" src="/src/assets/images/principal_portrait_1797434928828.jpg" alt="Principal of Origin Central School" />
+          </div>
+          <div>
+            <span class="section-kicker">Message from the Principal</span>
+            <h2 data-principal-name>Dr. Sarita Sharma (Sample Profile)</h2>
+            <p style="font-weight:600;color:var(--color-secondary);" data-principal-designation>Principal, Origin Central School</p>
+            <p data-principal-message>
+              At Origin Central School, we believe education extends far beyond textbooks and examinations. Our commitment is to nurture curious minds, ethical character, and lifelong resilience within a structured, joyful CBSE learning environment.
+            </p>
+            <p>
+              Every child arrives at school with unique talents and questions. Our educators strive to create classrooms where learners feel safe to ask why, collaborate respectfully with peers, and build steady habits of reading, inquiry, and reflection.
+            </p>
+            <div class="card" style="background:var(--color-bg-light);margin-top:1.5rem;">
+              <h4>Professional Biography (Sample Profile)</h4>
+              <p style="font-size:0.9rem;color:var(--color-text-muted);margin-bottom:0.5rem;">
+                <strong>Qualifications:</strong> Ph.D. Education, M.A. English Literature, B.Ed.
+              </p>
+              <p style="font-size:0.9rem;color:var(--color-text-muted);margin-bottom:0;">
+                With over two decades in CBSE academic leadership, faculty development, and curriculum design, Dr. Sharma champions competency-based pedagogy, student mental well-being, and constructive parent-school partnerships.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        OCS.Components.renderPageBanner(
+          "Principal's Message",
+          'Academic leadership, mentorship philosophy, and message to students and parents.',
+          [{ label: 'Home', href: 'index.html' }, { label: 'About Us', href: 'pages/about.html' }, { label: "Principal's Message" }]
+        );
+      });
+    </script>
+  </body>
+</html>

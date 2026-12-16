@@ -1,0 +1,74 @@
+[
+  {
+    "id": "RES-2026-01",
+    "year": "2025-26",
+    "class": "Class X",
+    "examName": "CBSE Board Examination (Sample Data)",
+    "studentName": "Aarav Verma (Sample)",
+    "rollNo": "1012",
+    "percentage": 96.4,
+    "grade": "A1",
+    "subjects": [
+      { "name": "English", "max": 100, "obtained": 95, "grade": "A1" },
+      { "name": "Mathematics", "max": 100, "obtained": 98, "grade": "A1" },
+      { "name": "Science", "max": 100, "obtained": 97, "grade": "A1" },
+      { "name": "Social Science", "max": 100, "obtained": 94, "grade": "A1" },
+      { "name": "Hindi / Computer Applications", "max": 100, "obtained": 98, "grade": "A1" }
+    ],
+    "published": true
+  },
+  {
+    "id": "RES-2026-02",
+    "year": "2025-26",
+    "class": "Class XII",
+    "examName": "CBSE Senior Secondary (Sample Data)",
+    "studentName": "Rohan Kulkarni (Sample)",
+    "rollNo": "1219",
+    "percentage": 95.2,
+    "grade": "A1",
+    "subjects": [
+      { "name": "English Core", "max": 100, "obtained": 94, "grade": "A1" },
+      { "name": "Physics", "max": 100, "obtained": 95, "grade": "A1" },
+      { "name": "Chemistry", "max": 100, "obtained": 93, "grade": "A1" },
+      { "name": "Mathematics", "max": 100, "obtained": 97, "grade": "A1" },
+      { "name": "Computer Science", "max": 100, "obtained": 97, "grade": "A1" }
+    ],
+    "published": true
+  },
+  {
+    "id": "RES-2025-01",
+    "year": "2024-25",
+    "class": "Class X",
+    "examName": "CBSE Board Examination (Sample Data)",
+    "studentName": "Meera Nair (Sample)",
+    "rollNo": "1008",
+    "percentage": 94.8,
+    "grade": "A1",
+    "subjects": [
+      { "name": "English", "max": 100, "obtained": 94, "grade": "A1" },
+      { "name": "Mathematics", "max": 100, "obtained": 96, "grade": "A1" },
+      { "name": "Science", "max": 100, "obtained": 95, "grade": "A1" },
+      { "name": "Social Science", "max": 100, "obtained": 93, "grade": "A1" },
+      { "name": "Information Technology", "max": 100, "obtained": 96, "grade": "A1" }
+    ],
+    "published": true
+  },
+  {
+    "id": "RES-2026-03",
+    "year": "2025-26",
+    "class": "Class VIII",
+    "examName": "Annual Term Assessment (Sample Data)",
+    "studentName": "Ananya Iyer (Sample)",
+    "rollNo": "804",
+    "percentage": 93.6,
+    "grade": "A1",
+    "subjects": [
+      { "name": "English", "max": 100, "obtained": 93, "grade": "A1" },
+      { "name": "Mathematics", "max": 100, "obtained": 96, "grade": "A1" },
+      { "name": "Science", "max": 100, "obtained": 94, "grade": "A1" },
+      { "name": "Social Studies", "max": 100, "obtained": 91, "grade": "A1" },
+      { "name": "Computer Studies", "max": 100, "obtained": 94, "grade": "A1" }
+    ],
+    "published": true
+  }
+]

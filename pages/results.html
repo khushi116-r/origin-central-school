@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Academic Results | Origin Central School</title>
+    <meta name="description" content="Sample class-wise academic results, examination highlights, and downloadable sample result sheets for Origin Central School." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/forms.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+    <div id="page-banner-mount"></div>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="demo-notice">
+            <strong>Sample Examination Data:</strong> All student marks, percentages, and result sheets displayed here are fictional demonstration records for platform preview.
+          </div>
+
+          <div class="filter-bar">
+            <div style="display:flex;gap:0.75rem;flex-wrap:wrap;">
+              <select id="results-year-filter" class="form-control" style="width:180px;" aria-label="Filter by academic year">
+                <option value="All">All Years</option>
+                <option value="2025-26">2025–26</option>
+                <option value="2024-25">2024–25</option>
+              </select>
+              <select id="results-class-filter" class="form-control" style="width:180px;" aria-label="Filter by class">
+                <option value="All">All Classes</option>
+                <option value="Class XII">Class XII</option>
+                <option value="Class X">Class X</option>
+                <option value="Class VIII">Class VIII</option>
+              </select>
+            </div>
+            <a href="../parent/parent-login.html" class="btn btn-primary btn-sm">Parent Portal Report Cards</a>
+          </div>
+
+          <div id="results-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/results.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        OCS.Components.renderPageBanner(
+          'Academic Results (Sample Data)',
+          'Class-wise examination performance highlights and downloadable sample summaries.',
+          [{ label: 'Home', href: 'index.html' }, { label: 'Academics', href: 'pages/academics.html' }, { label: 'Results' }]
+        );
+      });
+    </script>
+  </body>
+</html>

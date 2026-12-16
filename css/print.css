@@ -1,0 +1,60 @@
+/* ==========================================================================
+   Origin Central School — Print Stylesheet (Receipts, Results, Applications)
+   ========================================================================== */
+
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    font-size: 12pt;
+  }
+
+  .top-info-bar,
+  .site-header,
+  .site-footer,
+  .floating-widgets,
+  .portal-sidebar,
+  .portal-topbar,
+  .admin-sidebar,
+  .admin-topbar,
+  .no-print,
+  .btn,
+  .demo-notice {
+    display: none !important;
+  }
+
+  .portal-shell,
+  .admin-shell,
+  .portal-main,
+  .admin-main {
+    display: block !important;
+    background: #FFFFFF !important;
+  }
+
+  .portal-content,
+  .admin-content,
+  .container {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .card {
+    border: 1px solid #CCCCCC !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+
+  .print-header {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid #102A43;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+  }
+}
+
+.print-header {
+  display: none;
+}

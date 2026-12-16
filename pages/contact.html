@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | Origin Central School</title>
+    <meta name="description" content="Contact Origin Central School Admissions Office, Principal's Secretariat, and Transport Desk." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/forms.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+    <div id="page-banner-mount"></div>
+
+    <main>
+      <section class="section">
+        <div class="container split-stretch">
+          <div>
+            <span class="section-kicker">Get In Touch</span>
+            <h2>School Campus &amp; Office Details</h2>
+            <p>We welcome parents, prospective families, and community members to reach out during office hours or send an online message.</p>
+            <div class="card" style="margin-bottom:1.25rem;">
+              <div style="display:flex;flex-direction:column;gap:0.75rem;font-size:0.925rem;">
+                <div><strong>Address:</strong> <span data-school-address>[INSERT SCHOOL ADDRESS]</span></div>
+                <div><strong>Phone:</strong> <span data-school-phone>[INSERT PHONE NUMBER]</span></div>
+                <div><strong>Email:</strong> <span data-school-email>[INSERT EMAIL ADDRESS]</span></div>
+                <div><strong>Office Timings:</strong> <span data-school-timings>Mon – Sat: 8:00 AM – 2:30 PM</span></div>
+                <div><strong>CBSE Affiliation No.:</strong> <span data-school-affiliation>[INSERT AFFILIATION NUMBER]</span></div>
+              </div>
+            </div>
+            <div class="card" style="background:var(--color-bg-light);">
+              <h4>Admissions &amp; Campus Visits</h4>
+              <p style="font-size:0.885rem;color:var(--color-text-muted);margin-bottom:0;">
+                Guided campus tours are available Monday through Saturday between 9:30 AM and 1:00 PM by appointment.
+              </p>
+            </div>
+          </div>
+
+          <div class="card" style="padding:2rem;">
+            <h3 style="margin-bottom:1rem;">Send Us a Message</h3>
+            <div id="contact-alert" class="form-alert"></div>
+            <form id="contact-form" class="form-grid" novalidate>
+              <div class="form-group">
+                <label class="form-label" for="c-name">Your Name <span class="form-required">*</span></label>
+                <input id="c-name" name="name" class="form-control" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="c-phone">Phone Number <span class="form-required">*</span></label>
+                <input id="c-phone" name="phone" class="form-control" data-validate="phone" required />
+              </div>
+              <div class="form-group full-width">
+                <label class="form-label" for="c-email">Email Address <span class="form-required">*</span></label>
+                <input id="c-email" name="email" type="email" class="form-control" required />
+              </div>
+              <div class="form-group full-width">
+                <label class="form-label" for="c-sub">Subject <span class="form-required">*</span></label>
+                <input id="c-sub" name="subject" class="form-control" placeholder="e.g. Admission query, Transport, Feedback" required />
+              </div>
+              <div class="form-group full-width">
+                <label class="form-label" for="c-msg">Message <span class="form-required">*</span></label>
+                <textarea id="c-msg" name="message" class="form-control" required></textarea>
+              </div>
+              <div class="form-group full-width">
+                <button type="submit" class="btn btn-primary">Send Message</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/validation.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/forms.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        OCS.Components.renderPageBanner(
+          'Contact Origin Central School',
+          'Reach our Admissions Desk, Administrative Office, or Academic Secretariat.',
+          [{ label: 'Home', href: 'index.html' }, { label: 'Contact Us' }]
+        );
+      });
+    </script>
+  </body>
+</html>

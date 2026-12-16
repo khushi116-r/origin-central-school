@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Faculty | Origin Central School</title>
+    <meta name="description" content="Explore Origin Central School's dedicated educators, qualifications, subjects, and teaching experience." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/forms.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+    <div id="page-banner-mount"></div>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="demo-notice">
+            <strong>Sample Faculty Profiles:</strong> Profiles below represent demonstration faculty records and can be updated from the Admin Dashboard.
+          </div>
+
+          <div class="filter-bar">
+            <div class="filter-tabs" id="faculty-filter-tabs" role="tablist">
+              <button type="button" class="filter-tab active" data-dept="All">All Departments</button>
+              <button type="button" class="filter-tab" data-dept="Administration">Administration</button>
+              <button type="button" class="filter-tab" data-dept="Science">Science</button>
+              <button type="button" class="filter-tab" data-dept="Mathematics">Mathematics</button>
+              <button type="button" class="filter-tab" data-dept="Languages">Languages</button>
+              <button type="button" class="filter-tab" data-dept="Computer Science">Computer Science</button>
+              <button type="button" class="filter-tab" data-dept="Primary Wing">Primary Wing</button>
+            </div>
+            <input type="search" id="faculty-search" class="form-control" style="width:260px;" placeholder="Search name or subject..." aria-label="Search faculty" />
+          </div>
+
+          <div class="grid-3" id="faculty-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/faculty.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        OCS.Components.renderPageBanner(
+          'Faculty Directory',
+          'Qualified educators dedicated to academic clarity and student mentorship.',
+          [{ label: 'Home', href: 'index.html' }, { label: 'Academics', href: 'pages/academics.html' }, { label: 'Faculty' }]
+        );
+      });
+    </script>
+  </body>
+</html>

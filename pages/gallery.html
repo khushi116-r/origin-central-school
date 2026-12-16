@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Photo Gallery | Origin Central School</title>
+    <meta name="description" content="Explore campus infrastructure, classroom activities, sports events, annual functions, and cultural moments at Origin Central School." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+    <div id="page-banner-mount"></div>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="filter-bar">
+            <div class="filter-tabs" id="gallery-filter-tabs">
+              <button type="button" class="filter-tab active" data-category="All">All Photos</button>
+              <button type="button" class="filter-tab" data-category="Annual functions">Annual Functions</button>
+              <button type="button" class="filter-tab" data-category="Sports activities">Sports Activities</button>
+              <button type="button" class="filter-tab" data-category="Cultural events">Cultural Events</button>
+              <button type="button" class="filter-tab" data-category="Classroom activities">Classroom Activities</button>
+              <button type="button" class="filter-tab" data-category="School infrastructure">School Infrastructure</button>
+              <button type="button" class="filter-tab" data-category="Educational trips">Educational Trips</button>
+            </div>
+          </div>
+
+          <div class="gallery-grid" id="full-gallery-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/gallery.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        OCS.Components.renderPageBanner(
+          'Campus Photo Gallery',
+          'Filter albums by category and click any photograph to inspect it in full-screen lightbox view.',
+          [{ label: 'Home', href: 'index.html' }, { label: 'Gallery' }]
+        );
+      });
+    </script>
+  </body>
+</html>

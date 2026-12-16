@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Infrastructure | Origin Central School</title>
+    <meta name="description" content="Explore Origin Central School's campus building, smart classrooms, laboratories, central library, playground, transport, and safety facilities." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+    <div id="page-banner-mount"></div>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="grid-2" style="gap:2rem;">
+            <article class="card card-media">
+              <div class="card-media-img"><img src="/src/assets/images/hero_school_campus_1797434927298.jpg" alt="School Campus Building" loading="lazy" /></div>
+              <div class="card-media-body">
+                <h3>Academic Campus Building</h3>
+                <p class="card-desc">Spacious, ventilated academic wings with wide corridors, wheelchair-accessible ramps, drinking water stations, and fire safety compliance.</p>
+              </div>
+            </article>
+            <article class="card card-media">
+              <div class="card-media-img"><img src="/src/assets/images/smart_classroom_1797434927048.jpg" alt="Smart Classrooms" loading="lazy" /></div>
+              <div class="card-media-body">
+                <h3>Smart Classrooms</h3>
+                <p class="card-desc">Ergonomic student seating, interactive digital teaching boards, acoustic panels, and abundant natural daylight.</p>
+                <a href="smart-classrooms.html" class="card-link">Explore Smart Classrooms &rarr;</a>
+              </div>
+            </article>
+            <article class="card card-media">
+              <div class="card-media-img"><img src="/src/assets/images/science_laboratory_1797434927774.jpg" alt="Science Laboratories" loading="lazy" /></div>
+              <div class="card-media-body">
+                <h3>Science &amp; Computer Laboratories</h3>
+                <p class="card-desc">Dedicated Physics, Chemistry, Biology, Mathematics, and Computer Science labs built to CBSE practical norms.</p>
+                <a href="laboratories.html" class="card-link">Explore Laboratories &rarr;</a>
+              </div>
+            </article>
+            <article class="card card-media">
+              <div class="card-media-img"><img src="/src/assets/images/school_library_1797434928802.jpg" alt="Central Library" loading="lazy" /></div>
+              <div class="card-media-body">
+                <h3>Central Library</h3>
+                <p class="card-desc">Curated collection of encyclopedias, curriculum references, fiction, periodicals, and quiet reading tables.</p>
+                <a href="library.html" class="card-link">Explore Library &rarr;</a>
+              </div>
+            </article>
+            <article class="card card-media">
+              <div class="card-media-img"><img src="/src/assets/images/sports_playground_1797434927837.jpg" alt="Sports Playground" loading="lazy" /></div>
+              <div class="card-media-body">
+                <h3>Playground &amp; Athletics Track</h3>
+                <p class="card-desc">Expansive outdoor field with athletics track, football pitch, basketball courts, and dedicated sports coaching.</p>
+                <a href="sports.html" class="card-link">Explore Sports &rarr;</a>
+              </div>
+            </article>
+            <article class="card">
+              <h3>Transportation &amp; Safety Facilities</h3>
+              <p class="card-desc">Our campus integrates controlled visitor entry, CCTV monitoring across common corridors, a staffed medical room, and GPS-equipped school buses with trained attendants.</p>
+              <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:auto;">
+                <a href="transport.html" class="btn btn-primary btn-sm">Transport Details</a>
+                <a href="facilities.html#safety-security" class="btn btn-outline btn-sm">Safety Standards</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        OCS.Components.renderPageBanner(
+          'Campus Infrastructure',
+          'Designed for safe, collaborative, and inspiring CBSE learning.',
+          [{ label: 'Home', href: 'index.html' }, { label: 'About Us', href: 'pages/about.html' }, { label: 'Infrastructure' }]
+        );
+      });
+    </script>
+  </body>
+</html>

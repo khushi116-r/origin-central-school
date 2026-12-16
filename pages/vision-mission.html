@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vision &amp; Mission | Origin Central School</title>
+    <meta name="description" content="Explore the vision, mission, core values, and educational objectives of Origin Central School." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+    <div id="page-banner-mount"></div>
+
+    <main>
+      <section class="section">
+        <div class="container grid-2">
+          <article class="card" style="padding:2rem;">
+            <span class="section-kicker">Vision Statement</span>
+            <h2>Inspiring Lifelong Curiosity &amp; Integrity</h2>
+            <p style="margin-bottom:0;">
+              To cultivate an inclusive, intellectually vibrant CBSE school community where every student develops critical thinking, ethical judgment, and the confidence to contribute meaningfully to society.
+            </p>
+          </article>
+          <article class="card" style="padding:2rem;">
+            <span class="section-kicker">Mission Statement</span>
+            <h2>Excellence in Academics &amp; Holistic Growth</h2>
+            <p style="margin-bottom:0;">
+              To provide high-quality, experiential CBSE instruction supported by caring educators, modern learning spaces, athletics, and active partnership with parents.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-light">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Guiding Principles</span>
+            <h2>Core Values &amp; Educational Objectives</h2>
+          </div>
+          <div class="grid-3">
+            <article class="card">
+              <div class="editorial-index">01. Integrity</div>
+              <h3>Honesty &amp; Accountability</h3>
+              <p class="card-desc">Encouraging students to take ownership of their academic work, actions, and commitments.</p>
+            </article>
+            <article class="card">
+              <div class="editorial-index">02. Inquiry</div>
+              <h3>Scientific Temper</h3>
+              <p class="card-desc">Fostering curiosity, evidence-based reasoning, and hands-on experimentation across disciplines.</p>
+            </article>
+            <article class="card">
+              <div class="editorial-index">03. Empathy</div>
+              <h3>Respect &amp; Service</h3>
+              <p class="card-desc">Building an inclusive environment where diverse backgrounds and perspectives are valued.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        OCS.Components.renderPageBanner(
+          'Vision, Mission & Core Values',
+          'Our guiding educational philosophy and commitment to holistic student development.',
+          [{ label: 'Home', href: 'index.html' }, { label: 'About Us', href: 'pages/about.html' }, { label: 'Vision & Mission' }]
+        );
+      });
+    </script>
+  </body>
+</html>

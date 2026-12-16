@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Academics | Origin Central School</title>
+    <meta name="description" content="Explore Origin Central School's CBSE academic overview, teaching methodology, academic standards, and student learning outcomes." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+    <div id="page-banner-mount"></div>
+
+    <main>
+      <section class="section">
+        <div class="container split-stretch">
+          <div>
+            <span class="section-kicker">Academic Overview</span>
+            <h2>CBSE Curriculum &amp; Competency-Based Learning</h2>
+            <p>
+              Origin Central School follows the Central Board of Secondary Education (CBSE) curriculum guided by National Education Policy (NEP 2020) principles. Our academic program emphasizes conceptual depth, communication skills, scientific reasoning, and real-world problem solving.
+            </p>
+            <p>
+              Regular formative assessments, laboratory practicals, interdisciplinary projects, and individualized remedial mentoring ensure every student progresses steadily.
+            </p>
+            <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1.25rem;">
+              <a href="curriculum.html" class="btn btn-primary btn-sm">Stage-Wise Curriculum</a>
+              <a href="faculty.html" class="btn btn-outline btn-sm">Meet Our Faculty</a>
+              <a href="results.html" class="btn btn-outline btn-sm">Sample Results</a>
+            </div>
+          </div>
+          <div class="split-media">
+            <img src="/src/assets/images/smart_classroom_1797434927048.jpg" alt="Interactive CBSE classroom learning" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-light">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Teaching Methodology</span>
+            <h2>How Students Learn at Origin Central School</h2>
+          </div>
+          <div class="grid-3">
+            <article class="card">
+              <div class="editorial-index">01. Foundation</div>
+              <h3>Concept Clarification</h3>
+              <p class="card-desc">Interactive smartboard visuals, storytelling, and guided classroom dialogue introduce every new topic.</p>
+            </article>
+            <article class="card">
+              <div class="editorial-index">02. Application</div>
+              <h3>Experiential Labs &amp; Projects</h3>
+              <p class="card-desc">Science experiments, math models, coding tasks, and library research turn theory into hands-on understanding.</p>
+            </article>
+            <article class="card">
+              <div class="editorial-index">03. Feedback</div>
+              <h3>Diagnostic Assessment</h3>
+              <p class="card-desc">Periodic evaluations and Parent-Teacher Interactions identify strengths early and support learners proactively.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        OCS.Components.renderPageBanner(
+          'Academics Overview',
+          'CBSE-aligned pedagogy focused on clarity, inquiry, and measurable learning outcomes.',
+          [{ label: 'Home', href: 'index.html' }, { label: 'Academics' }]
+        );
+      });
+    </script>
+  </body>
+</html>

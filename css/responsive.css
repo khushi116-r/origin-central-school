@@ -1,0 +1,94 @@
+/* ==========================================================================
+   Origin Central School — Responsive Breakpoints
+   Mobile: 320px - 767px | Tablet: 768px - 1023px | Desktop: 1024px+
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .main-nav,
+  .header-actions .btn-portal-desktop {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 1023px) {
+  .grid-4,
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .grid-3,
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .split-stretch,
+  .principal-split {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .principal-photo-frame {
+    max-width: 340px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stepper {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .top-info-bar {
+    display: none;
+  }
+
+  .header-inner {
+    height: 64px;
+  }
+
+  .brand-name {
+    font-size: 1rem;
+  }
+
+  .section {
+    padding: 3.25rem 0;
+  }
+
+  .hero-section {
+    min-height: 480px;
+  }
+
+  .hero-content {
+    padding: 3rem 0;
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4,
+  .stats-grid,
+  .gallery-grid,
+  .form-grid,
+  .review-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stepper {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lightbox-prev { left: 0.5rem; }
+  .lightbox-next { right: 0.5rem; }
+
+  .floating-widgets {
+    right: 0.85rem;
+    bottom: 0.85rem;
+  }
+}

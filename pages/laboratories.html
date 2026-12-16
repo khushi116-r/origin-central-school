@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Science &amp; Computer Laboratories | Origin Central School</title>
+    <meta name="description" content="Explore Physics, Chemistry, Biology, and Computer Science laboratories at Origin Central School." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+    <div id="page-banner-mount"></div>
+
+    <main>
+      <section class="section">
+        <div class="container split-stretch">
+          <div class="split-media">
+            <img src="/src/assets/images/science_laboratory_1797434927774.jpg" alt="Science Laboratory at Origin Central School" />
+          </div>
+          <div>
+            <span class="section-kicker">Practical Inquiry</span>
+            <h2>Science Laboratories (Physics, Chemistry &amp; Biology)</h2>
+            <p>
+              Hands-on experimentation sits at the heart of scientific learning. Our separate Physics, Chemistry, and Biology laboratories allow students from middle school through senior secondary classes to perform CBSE practical investigations safely under faculty and lab-assistant supervision.
+            </p>
+            <ul>
+              <li>Optical microscopes, analytical balances, and standard glassware</li>
+              <li>Dedicated chemical safety storage, fume ventilation, and eyewash stations</li>
+              <li>Optical benches, circuit boards, and specimen collections</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-light" id="computer-lab">
+        <div class="container">
+          <div class="card" style="padding:2rem;">
+            <span class="section-kicker">Digital &amp; Coding Lab</span>
+            <h2>Computer Science &amp; Innovation Laboratory</h2>
+            <p>
+              Equipped with networked desktop workstations, structured coding curricula, and supervised internet filtering, our Computer Lab introduces students to computational thinking, Python programming, database concepts, and responsible digital citizenship.
+            </p>
+            <div class="grid-3" style="margin-top:1.25rem;">
+              <div class="card"><h4>1:1 Workstation Ratio</h4><p class="card-desc" style="margin:0;">Dedicated computer terminal for each student during practical periods.</p></div>
+              <div class="card"><h4>CBSE CS &amp; AI Aligned</h4><p class="card-desc" style="margin:0;">Supports Python, SQL, web fundamentals, and introductory AI modules.</p></div>
+              <div class="card"><h4>Safe Network Policy</h4><p class="card-desc" style="margin:0;">Firewall-protected campus intranet monitored by IT faculty.</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        OCS.Components.renderPageBanner(
+          'Science & Computer Laboratories',
+          'Modern practical labs fostering scientific inquiry, experimentation, and computational literacy.',
+          [{ label: 'Home', href: 'index.html' }, { label: 'Facilities', href: 'pages/facilities.html' }, { label: 'Laboratories' }]
+        );
+      });
+    </script>
+  </body>
+</html>

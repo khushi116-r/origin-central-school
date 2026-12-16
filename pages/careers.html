@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Careers &amp; Vacancies | Origin Central School</title>
+    <meta name="description" content="Explore teaching and administrative career opportunities at Origin Central School." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+    <div id="page-banner-mount"></div>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <span class="section-kicker">Join Our Team</span>
+              <h2>Current Teaching &amp; Campus Vacancies</h2>
+              <p class="section-lead">We welcome passionate CBSE educators, laboratory coordinators, and coaches committed to student growth.</p>
+            </div>
+            <a href="apply-job.html" class="btn btn-primary">General Job Application</a>
+          </div>
+
+          <div class="demo-notice">
+            <strong>Sample Openings:</strong> Vacancies below are sample demonstration postings managed via Admin Dashboard &rarr; Vacancies.
+          </div>
+
+          <div class="grid-2" id="vacancies-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/validation.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/forms.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        OCS.Components.renderPageBanner(
+          'Careers & Vacancies',
+          'Academic and administrative opportunities at Origin Central School.',
+          [{ label: 'Home', href: 'index.html' }, { label: 'Careers' }]
+        );
+      });
+    </script>
+  </body>
+</html>

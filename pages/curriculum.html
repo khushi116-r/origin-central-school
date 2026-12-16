@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CBSE Curriculum | Origin Central School</title>
+    <meta name="description" content="Stage-wise CBSE curriculum for Primary, Middle, Secondary, and Senior Secondary wings at Origin Central School." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+    <div id="page-banner-mount"></div>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="grid-2">
+            <article class="card">
+              <div class="editorial-index">Classes I – V</div>
+              <h3>Primary Education</h3>
+              <p class="card-desc">Focuses on foundational literacy, numeracy, environmental awareness, creative arts, and joyful activity-based discovery.</p>
+              <div style="font-size:0.875rem;"><strong>Core Subjects:</strong> English, Hindi, Mathematics, Environmental Studies (EVS), Computer Basics, Art &amp; Physical Education.</div>
+            </article>
+            <article class="card">
+              <div class="editorial-index">Classes VI – VIII</div>
+              <h3>Middle School</h3>
+              <p class="card-desc">Transitions learners into structured scientific inquiry, mathematical reasoning, third-language fluency, and project-based social studies.</p>
+              <div style="font-size:0.875rem;"><strong>Core Subjects:</strong> English, Hindi, Sanskrit/Third Language, Mathematics, Science, Social Science, Coding &amp; Robotics.</div>
+            </article>
+            <article class="card">
+              <div class="editorial-index">Classes IX – X</div>
+              <h3>Secondary Education</h3>
+              <p class="card-desc">Rigorous CBSE board curriculum combining deep analytical study, laboratory practicals, and structured exam readiness clinics.</p>
+              <div style="font-size:0.875rem;"><strong>Core Subjects:</strong> English Language &amp; Literature, Hindi/Sanskrit, Mathematics, Science (Physics, Chemistry, Biology), Social Science, Information Technology / AI.</div>
+            </article>
+            <article class="card">
+              <div class="editorial-index">Classes XI – XII</div>
+              <h3>Senior Secondary Education</h3>
+              <p class="card-desc">Specialized stream pathways with dedicated career guidance, research assignments, and CBSE board practical preparation.</p>
+              <div style="font-size:0.875rem;">
+                <strong>Streams Offered:</strong> Science (PCM / PCB), Commerce (Accountancy, Business Studies, Economics), Humanities (History, Political Science, Psychology).
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        OCS.Components.renderPageBanner(
+          'CBSE Curriculum Structure',
+          'Progressive academic pathways from Primary foundational years to Senior Secondary streams.',
+          [{ label: 'Home', href: 'index.html' }, { label: 'Academics', href: 'pages/academics.html' }, { label: 'Curriculum' }]
+        );
+      });
+    </script>
+  </body>
+</html>

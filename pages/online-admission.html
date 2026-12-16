@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Admission Form | Origin Central School</title>
+    <meta name="description" content="Submit the multi-step online admission application for Origin Central School." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/forms.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+    <link rel="stylesheet" href="../css/print.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+    <div id="page-banner-mount" class="no-print"></div>
+
+    <main>
+      <section class="section">
+        <div class="container" style="max-width:920px;">
+          <div id="adm-form-wrapper">
+            <div class="demo-notice">
+              <strong>Demo Mode Notice:</strong> Submitted applications are stored locally in <code>localStorage</code> with a generated reference ID for demonstration. File attachments record filename metadata only until connected to a secure Flask backend.
+            </div>
+
+            <div class="stepper" aria-label="Application Progress">
+              <div class="step-item active"><span class="step-num">1</span><span>Student</span></div>
+              <div class="step-item"><span class="step-num">2</span><span>Parent</span></div>
+              <div class="step-item"><span class="step-num">3</span><span>Address</span></div>
+              <div class="step-item"><span class="step-num">4</span><span>Prev School</span></div>
+              <div class="step-item"><span class="step-num">5</span><span>Documents</span></div>
+              <div class="step-item"><span class="step-num">6</span><span>Review</span></div>
+            </div>
+
+            <div class="card" style="padding:2rem;">
+              <form id="online-admission-form" novalidate>
+                <!-- Step 1 -->
+                <div class="step-panel active">
+                  <h3 style="margin-bottom:1.25rem;">Step 1: Student Information</h3>
+                  <div class="form-grid">
+                    <div class="form-group full-width">
+                      <label class="form-label" for="adm-sname">Student Full Name <span class="form-required">*</span></label>
+                      <input id="adm-sname" name="studentName" class="form-control" required />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="adm-dob">Date of Birth <span class="form-required">*</span></label>
+                      <input id="adm-dob" name="dob" type="date" class="form-control" required />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="adm-gender">Gender <span class="form-required">*</span></label>
+                      <select id="adm-gender" name="gender" class="form-control" required>
+                        <option value="">Select Gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Other</option>
+                      </select>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="adm-class">Applying Class <span class="form-required">*</span></label>
+                      <select id="adm-class" name="applyingClass" class="form-control" required>
+                        <option value="">Select Class</option>
+                        <option>Nursery</option><option>LKG</option><option>UKG</option>
+                        <option>Class I</option><option>Class II</option><option>Class III</option>
+                        <option>Class IV</option><option>Class V</option><option>Class VI</option>
+                        <option>Class VII</option><option>Class VIII</option><option>Class IX</option>
+                        <option>Class XI (Science)</option><option>Class XI (Commerce)</option><option>Class XI (Humanities)</option>
+                      </select>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="adm-nat">Nationality <span class="form-required">*</span></label>
+                      <input id="adm-nat" name="nationality" class="form-control" value="Indian" required />
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="step-panel">
+                  <h3 style="margin-bottom:1.25rem;">Step 2: Parent &amp; Guardian Information</h3>
+                  <div class="form-grid">
+                    <div class="form-group">
+                      <label class="form-label" for="adm-father">Father's Name <span class="form-required">*</span></label>
+                      <input id="adm-father" name="fatherName" class="form-control" required />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="adm-mother">Mother's Name <span class="form-required">*</span></label>
+                      <input id="adm-mother" name="motherName" class="form-control" required />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="adm-guard">Guardian Name (if applicable)</label>
+                      <input id="adm-guard" name="guardianName" class="form-control" />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="adm-phone">Mobile Number <span class="form-required">*</span></label>
+                      <input id="adm-phone" name="phone" type="tel" class="form-control" data-validate="phone" placeholder="10-digit mobile" required />
+                    </div>
+                    <div class="form-group full-width">
+                      <label class="form-label" for="adm-email">Email Address <span class="form-required">*</span></label>
+                      <input id="adm-email" name="email" type="email" class="form-control" required />
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="step-panel">
+                  <h3 style="margin-bottom:1.25rem;">Step 3: Residential Address</h3>
+                  <div class="form-grid">
+                    <div class="form-group full-width">
+                      <label class="form-label" for="adm-addr">Complete Address <span class="form-required">*</span></label>
+                      <textarea id="adm-addr" name="address" class="form-control" required></textarea>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="adm-city">City <span class="form-required">*</span></label>
+                      <input id="adm-city" name="city" class="form-control" required />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="adm-state">State <span class="form-required">*</span></label>
+                      <input id="adm-state" name="state" class="form-control" required />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="adm-pin">PIN Code <span class="form-required">*</span></label>
+                      <input id="adm-pin" name="pinCode" class="form-control" data-validate="pin" placeholder="6-digit PIN" required />
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="step-panel">
+                  <h3 style="margin-bottom:1.25rem;">Step 4: Previous School Information</h3>
+                  <div class="form-grid">
+                    <div class="form-group">
+                      <label class="form-label" for="adm-pschool">Previous School Name</label>
+                      <input id="adm-pschool" name="previousSchool" class="form-control" placeholder="Leave blank for Nursery/First-time entry" />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="adm-pclass">Previous Class</label>
+                      <input id="adm-pclass" name="previousClass" class="form-control" />
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="adm-pboard">Previous Board</label>
+                      <select id="adm-pboard" name="previousBoard" class="form-control">
+                        <option value="">Select Board</option>
+                        <option>CBSE</option>
+                        <option>ICSE</option>
+                        <option>State Board</option>
+                        <option>Pre-Primary / Not Applicable</option>
+                      </select>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="adm-pyear">Previous Academic Year</label>
+                      <input id="adm-pyear" name="previousYear" class="form-control" placeholder="e.g. 2025-26" />
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="step-panel">
+                  <h3 style="margin-bottom:0.5rem;">Step 5: Document Upload (Demo Only)</h3>
+                  <p class="form-hint" style="margin-bottom:1.25rem;">
+                    Demo Upload Notice: Selected filenames are recorded for review in this frontend demonstration. Actual binary file storage requires Flask backend integration.
+                  </p>
+                  <div class="form-grid">
+                    <div class="form-group"><label class="form-label" for="doc-photo">Student Photograph</label><input id="doc-photo" type="file" accept="image/*" class="form-control" /></div>
+                    <div class="form-group"><label class="form-label" for="doc-birth">Birth Certificate</label><input id="doc-birth" type="file" accept=".pdf,image/*" class="form-control" /></div>
+                    <div class="form-group"><label class="form-label" for="doc-marksheet">Previous Marksheet</label><input id="doc-marksheet" type="file" accept=".pdf,image/*" class="form-control" /></div>
+                    <div class="form-group"><label class="form-label" for="doc-tc">Transfer Certificate</label><input id="doc-tc" type="file" accept=".pdf,image/*" class="form-control" /></div>
+                    <div class="form-group full-width"><label class="form-label" for="doc-other">Other Documents (Optional)</label><input id="doc-other" type="file" accept=".pdf,image/*" class="form-control" /></div>
+                  </div>
+                </div>
+
+                <!-- Step 6 -->
+                <div class="step-panel">
+                  <h3 style="margin-bottom:0.5rem;">Step 6: Review &amp; Submit Application</h3>
+                  <p style="font-size:0.885rem;color:var(--color-text-muted);margin-bottom:1.25rem;">
+                    Verify all details below. Click "Edit" on any section to make changes before submitting.
+                  </p>
+                  <div id="adm-review-summary"></div>
+                </div>
+
+                <div class="step-actions">
+                  <button type="button" id="adm-prev-btn" class="btn btn-outline">Previous</button>
+                  <div style="display:flex;gap:0.75rem;">
+                    <button type="button" id="adm-next-btn" class="btn btn-primary">Next Step</button>
+                    <button type="submit" id="adm-submit-btn" class="btn btn-accent" style="display:none;">Submit Application</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <div id="adm-confirmation" style="display:none;"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/validation.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/admission.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        OCS.Components.renderPageBanner(
+          'Online Admission Application',
+          'Complete the 6-step registration form to generate your unique application reference number.',
+          [{ label: 'Home', href: 'index.html' }, { label: 'Admissions', href: 'pages/admissions.html' }, { label: 'Online Admission' }]
+        );
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "NOT-2026-01",
+    "title": "Admissions Open for Academic Session 2026–27 (Sample Notice)",
+    "category": "Admission Notices",
+    "date": "2026-12-10",
+    "important": true,
+    "published": true,
+    "summary": "Online and offline admission registration forms are now available for Nursery to Class IX and Class XI for the upcoming academic session.",
+    "content": "Parents seeking admission for their wards for the 2026–27 academic session may submit the online application form through the Admissions portal. Document verification and interactive parent-student meetings will follow the published schedule.",
+    "attachmentName": "OCS_Admission_Circular_2026_27_Sample.txt"
+  },
+  {
+    "id": "NOT-2026-02",
+    "title": "Pre-Board & Annual Examination Date Sheet Issued (Sample Notice)",
+    "category": "Examination Notices",
+    "date": "2026-12-08",
+    "important": true,
+    "published": true,
+    "summary": "Revised examination schedule for Classes IX to XII and practical assessment dates have been released for student preparation.",
+    "content": "Students of Classes X and XII are advised to collect their practical examination timetables from their respective class teachers. Reporting time for all morning sessions is 8:15 AM sharp in full school uniform.",
+    "attachmentName": "OCS_Exam_Schedule_Sample.txt"
+  },
+  {
+    "id": "NOT-2026-03",
+    "title": "Winter Vacation Schedule & Office Timings (Sample Notice)",
+    "category": "Holiday Notices",
+    "date": "2026-12-04",
+    "important": false,
+    "published": true,
+    "summary": "School will observe winter break as per the academic calendar; the administrative office remains open on working weekdays.",
+    "content": "Regular classes will pause during the designated winter break. The school administrative office and admission helpdesk will remain open from 9:00 AM to 1:30 PM on weekdays excluding public holidays.",
+    "attachmentName": "OCS_Winter_Break_Circular_Sample.txt"
+  },
+  {
+    "id": "NOT-2026-04",
+    "title": "Parent-Teacher Interaction (PTI) for Term II Progress (Sample Notice)",
+    "category": "Parent Announcements",
+    "date": "2026-11-29",
+    "important": false,
+    "published": true,
+    "summary": "Parents are invited to review Term II academic progress, attendance records, and co-curricular participation with class mentors.",
+    "content": "Individual time slots will be shared via the Parent Portal. Parents are requested to adhere to the allotted 15-minute slot to ensure smooth consultations for all families.",
+    "attachmentName": "OCS_PTI_Notice_Sample.txt"
+  },
+  {
+    "id": "NOT-2026-05",
+    "title": "Annual Science & Innovation Exhibition Registration (Sample Notice)",
+    "category": "Events",
+    "date": "2026-11-21",
+    "important": false,
+    "published": true,
+    "summary": "Students of Classes VI to XI may submit working model proposals in physics, sustainability, and robotics to their science mentors.",
+    "content": "Selected student teams will showcase working prototypes in the school auditorium. Mentorship sessions are held every Wednesday and Friday during activity periods.",
+    "attachmentName": "OCS_Science_Expo_Guidelines_Sample.txt"
+  },
+  {
+    "id": "NOT-2026-06",
+    "title": "Updated Transport Route Safety Guidelines (Sample Notice)",
+    "category": "General Notices",
+    "date": "2026-11-15",
+    "important": false,
+    "published": true,
+    "summary": "Revised bus boarding points and GPS alert registration instructions for families availing school transport.",
+    "content": "Parents using school transport are requested to update emergency contact numbers in the Parent Portal profile section and carry the authorized guardian escort card during afternoon dispersal.",
+    "attachmentName": "OCS_Transport_Advisory_Sample.txt"
+  }
+]

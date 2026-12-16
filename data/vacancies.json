@@ -1,0 +1,46 @@
+[
+  {
+    "id": "VAC-2026-01",
+    "title": "PGT Mathematics (Sample Opening)",
+    "department": "Senior Secondary Wing",
+    "qualification": "M.Sc. Mathematics with B.Ed.",
+    "experience": "3–5 Years CBSE Teaching Experience",
+    "employmentType": "Full-Time",
+    "deadline": "2027-01-15",
+    "published": true,
+    "description": "Seeking an experienced Mathematics educator for Classes XI and XII with strong CBSE board curriculum familiarity and analytical mentoring skills."
+  },
+  {
+    "id": "VAC-2026-02",
+    "title": "TGT Science — Physics & Chemistry (Sample Opening)",
+    "department": "Middle & Secondary Wing",
+    "qualification": "B.Sc. / M.Sc. with B.Ed. (CTET Qualified Preferred)",
+    "experience": "2–4 Years",
+    "employmentType": "Full-Time",
+    "deadline": "2027-01-20",
+    "published": true,
+    "description": "Facilitate laboratory-driven science instruction for Classes VI to X with emphasis on inquiry-based learning."
+  },
+  {
+    "id": "VAC-2026-03",
+    "title": "PRT All Subjects & Foundational Mentor (Sample Opening)",
+    "department": "Primary Wing",
+    "qualification": "Graduate with D.El.Ed. / B.Ed.",
+    "experience": "1–3 Years",
+    "employmentType": "Full-Time",
+    "deadline": "2027-01-25",
+    "published": true,
+    "description": "Warm, patient educator for Classes I to IV skilled in experiential numeracy, phonics, and classroom activity design."
+  },
+  {
+    "id": "VAC-2026-04",
+    "title": "Sports Coach & Physical Education Instructor (Sample Opening)",
+    "department": "Sports & Athletics",
+    "qualification": "B.P.Ed. / M.P.Ed.",
+    "experience": "2+ Years",
+    "employmentType": "Full-Time",
+    "deadline": "2027-01-30",
+    "published": true,
+    "description": "Conduct physical education classes, athletics coaching, and inter-school sports team conditioning."
+  }
+]

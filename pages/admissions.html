@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admissions | Origin Central School</title>
+    <meta name="description" content="Explore CBSE admission procedures, age criteria, required documents, schedule, and online application at Origin Central School." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/forms.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+    <div id="page-banner-mount"></div>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <span class="section-kicker">Academic Session 2026–27</span>
+              <h2>Admission Process &amp; Guidelines</h2>
+              <p class="section-lead">Transparent, parent-friendly enrollment across Nursery through Class IX and Class XI.</p>
+            </div>
+            <div style="display:flex;gap:0.75rem;flex-wrap:wrap;">
+              <a href="online-admission.html" class="btn btn-accent">Online Admission Form</a>
+              <a href="admission-status.html" class="btn btn-outline">Check Application Status</a>
+            </div>
+          </div>
+
+          <div class="grid-4" style="margin-bottom:3rem;">
+            <article class="card">
+              <div class="editorial-index">Step 01</div>
+              <h4>Online Registration</h4>
+              <p class="card-desc" style="margin:0;">Complete the 6-step online admission form or submit an initial enquiry with our Admissions Desk.</p>
+            </article>
+            <article class="card">
+              <div class="editorial-index">Step 02</div>
+              <h4>Document Verification</h4>
+              <p class="card-desc" style="margin:0;">Verify birth certificate, address proof, and previous academic transcripts at the school office.</p>
+            </article>
+            <article class="card">
+              <div class="editorial-index">Step 03</div>
+              <h4>Student Interaction</h4>
+              <p class="card-desc" style="margin:0;">Informal readiness interaction (Pre-Primary) or baseline academic assessment (Classes I–IX &amp; XI).</p>
+            </article>
+            <article class="card">
+              <div class="editorial-index">Step 04</div>
+              <h4>Enrollment Confirmation</h4>
+              <p class="card-desc" style="margin:0;">Admission confirmation, section allotment, and fee schedule completion within 7 working days.</p>
+            </article>
+          </div>
+
+          <div class="grid-2" style="margin-bottom:3rem;">
+            <article class="card">
+              <h3>Age Criteria &amp; Eligibility (Editable in js/config.js)</h3>
+              <p style="font-size:0.875rem;color:var(--color-text-muted);margin-bottom:1rem;">
+                Minimum age criteria aligned with CBSE and NEP 2020 entry guidelines:
+              </p>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead><tr><th>Class</th><th>Minimum Age / Eligibility</th></tr></thead>
+                  <tbody id="age-criteria-body"></tbody>
+                </table>
+              </div>
+            </article>
+
+            <article class="card">
+              <h3>Required Documents</h3>
+              <ul>
+                <li>Completed Online Application Summary Printout</li>
+                <li>Municipal Birth Certificate (self-attested copy)</li>
+                <li>4 Recent Passport-Size Photographs of the Student</li>
+                <li>Previous Class Progress Report / Marksheet (Class I onwards)</li>
+                <li>Original Transfer Certificate (TC) from previous recognized school</li>
+                <li>Parent/Guardian Identity &amp; Residential Address Proof</li>
+              </ul>
+              <h4 style="margin-top:1.25rem;">Tentative Admission Schedule (Sample)</h4>
+              <div style="font-size:0.885rem;color:var(--color-text-muted);">
+                <div><strong>Registration Opens:</strong> December 2026</div>
+                <div><strong>Interactions &amp; Assessments:</strong> January – February 2027</div>
+                <div><strong>Academic Session Begins:</strong> April 2027</div>
+              </div>
+            </article>
+          </div>
+
+          <div class="grid-2">
+            <div>
+              <span class="section-kicker">Questions</span>
+              <h2>Frequently Asked Questions</h2>
+              <div class="faq-list">
+                <div class="faq-item open">
+                  <button type="button" class="faq-question" aria-expanded="true">How do I apply online for admission?<span>+</span></button>
+                  <div class="faq-answer">Visit our Online Admission Form page, complete all six sections, review your entries, and submit to generate a unique reference number.</div>
+                </div>
+                <div class="faq-item">
+                  <button type="button" class="faq-question" aria-expanded="false">How can I check my child's application status?<span>+</span></button>
+                  <div class="faq-answer">Open the Admission Status page and enter your Application Reference Number along with the registered mobile number.</div>
+                </div>
+                <div class="faq-item">
+                  <button type="button" class="faq-question" aria-expanded="false">Is school bus transportation available?<span>+</span></button>
+                  <div class="faq-answer">Yes, supervised school bus routes operate across major residential sectors. Route availability can be confirmed during admission verification.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3>Quick Admission Enquiry</h3>
+              <div id="admission-enquiry-alert" class="form-alert"></div>
+              <form id="admission-enquiry-form" class="form-grid" novalidate>
+                <div class="form-group"><label class="form-label">Student Name <span class="form-required">*</span></label><input name="studentName" class="form-control" required /></div>
+                <div class="form-group"><label class="form-label">Parent Name <span class="form-required">*</span></label><input name="parentName" class="form-control" required /></div>
+                <div class="form-group"><label class="form-label">Phone <span class="form-required">*</span></label><input name="phone" class="form-control" data-validate="phone" required /></div>
+                <div class="form-group"><label class="form-label">Email <span class="form-required">*</span></label><input name="email" type="email" class="form-control" required /></div>
+                <div class="form-group full-width"><label class="form-label">Class Applying For <span class="form-required">*</span></label><input name="applyingClass" class="form-control" placeholder="e.g. Class IV" required /></div>
+                <div class="form-group full-width"><label class="form-label">Message</label><textarea name="message" class="form-control"></textarea></div>
+                <div class="form-group full-width"><button type="submit" class="btn btn-primary">Submit Enquiry</button></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/validation.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/forms.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        OCS.Components.renderPageBanner(
+          'Admissions',
+          'Clear enrollment procedures, eligibility guidelines, and online registration.',
+          [{ label: 'Home', href: 'index.html' }, { label: 'Admissions' }]
+        );
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apply for a Position | Origin Central School</title>
+    <meta name="description" content="Submit your teaching or administrative job application at Origin Central School." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/forms.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <div id="site-header-mount"></div>
+    <div id="page-banner-mount"></div>
+
+    <main>
+      <section class="section">
+        <div class="container" style="max-width:780px;">
+          <div class="demo-notice">
+            <strong>Demo Application Notice:</strong> Applications are saved in browser <code>localStorage</code> and visible in Admin Dashboard &rarr; Job Applications. File uploads store filename metadata only until backend integration.
+          </div>
+
+          <div class="card" style="padding:2rem;">
+            <div id="job-alert" class="form-alert"></div>
+            <form id="job-application-form" class="form-grid" novalidate>
+              <div class="form-group">
+                <label class="form-label" for="job-name">Applicant Full Name <span class="form-required">*</span></label>
+                <input id="job-name" name="applicantName" class="form-control" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="job-email">Email Address <span class="form-required">*</span></label>
+                <input id="job-email" name="email" type="email" class="form-control" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="job-phone">Phone Number <span class="form-required">*</span></label>
+                <input id="job-phone" name="phone" type="tel" class="form-control" data-validate="phone" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="job-position">Position Applied For <span class="form-required">*</span></label>
+                <select id="job-position" name="position" class="form-control" required></select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="job-qual">Highest Qualification <span class="form-required">*</span></label>
+                <input id="job-qual" name="qualification" class="form-control" placeholder="e.g. M.Sc. Physics, B.Ed." required />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="job-exp">Teaching / Work Experience <span class="form-required">*</span></label>
+                <input id="job-exp" name="experience" class="form-control" placeholder="e.g. 4 Years CBSE" required />
+              </div>
+              <div class="form-group full-width">
+                <label class="form-label" for="job-resume">Upload Resume (PDF/DOC — Demo Only)</label>
+                <input id="job-resume" type="file" accept=".pdf,.doc,.docx" class="form-control" />
+              </div>
+              <div class="form-group full-width">
+                <label class="form-label" for="job-cover">Cover Letter / Statement of Purpose <span class="form-required">*</span></label>
+                <textarea id="job-cover" name="coverLetter" class="form-control" required></textarea>
+              </div>
+              <div class="form-group full-width" style="display:flex;gap:0.75rem;flex-direction:row;">
+                <button type="submit" class="btn btn-primary">Submit Job Application</button>
+                <a href="careers.html" class="btn btn-outline">Back to Vacancies</a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+    <script src="../js/utils.js"></script>
+    <script src="../js/config.js"></script>
+    <script src="../js/storage.js"></script>
+    <script src="../js/validation.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/forms.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        OCS.Components.renderPageBanner(
+          'Job Application Form',
+          'Submit your credentials and teaching profile to Origin Central School.',
+          [{ label: 'Home', href: 'index.html' }, { label: 'Careers', href: 'pages/careers.html' }, { label: 'Apply' }]
+        );
+      });
+    </script>
+  </body>
+</html>
